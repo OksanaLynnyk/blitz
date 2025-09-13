@@ -1,0 +1,157 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.advantages {
+  @include media(to-desktop) {
+    padding-top: 0;
+  }
+
+  @include media(desktop) {
+    h2 {
+      opacity: 0.7;
+    }
+  }
+}
+
+.advantages-container {
+  @include media(desktop) {
+    position: relative;
+  }
+}
+
+.advantages-wrapper {
+  @include media(to-desktop) {
+    padding-top: 0;
+  }
+
+  @include media(desktop) {
+    padding-top: 20px;
+    padding-left: 122px;
+    padding-right: 111px;
+  }
+}
+
+.advantages-content-wrapper {
+  @include media(desktop) {
+    position: relative;
+    display: flex;
+  }
+}
+
+.advantages-item-shadow {
+  box-shadow: 0 0 40px 0 rgba(17, 124, 59, 0.5);
+  background: rgba(0, 153, 71, 0.1);
+  border-radius: 16px;
+
+  @include media(to-desktop) {
+    border: 2px solid #009947;
+    padding: 24px 16px;
+    width: 278px;
+    height: 163px;
+    margin: 0 auto;
+  }
+
+  @include media(desktop) {
+    border: 4px solid #009947;
+    padding: 80px 280px 77px 18px;
+    width: 559px;
+    height: 326px;
+    margin-top: 62px;
+    flex-shrink: 0;
+    opacity: 0.7;
+  }
+}
+
+.advantages-name {
+  margin-bottom: 16px;
+  font-weight: 700;
+  line-height: 150%;
+
+  @include media(to-desktop) {
+    font-size: 18px;
+  }
+
+  @include media(desktop) {
+    font-size: 22px;
+    opacity: 0.7;
+  }
+}
+
+.advantages-logo {
+  box-shadow: 0 0 40px 0 rgba(17, 124, 59, 0.5),
+    inset 0 0 2px 0 rgba(7, 45, 23, 0.5);
+
+  @include media(to-desktop) {
+    border-radius: 16px;
+    width: 66px;
+    height: 66px;
+    margin: 8px auto;
+  }
+
+  @include media(desktop) {
+    position: absolute;
+    border-radius: 40px;
+    width: 130px;
+    height: 130px;
+    top: 122px;
+    left: 356px;
+    opacity: 0.7;
+  }
+}
+
+.advantages-item {
+  @include media(to-desktop) {
+    border: 2px solid #009947;
+    border-radius: 16px;
+    padding: 24px 16px;
+    width: 278px;
+    height: 187px;
+    margin: 0 auto;
+  }
+
+  @include media(desktop) {
+    border: 4px solid #009947;
+    border-radius: 40px;
+    width: 559px;
+    height: 326px;
+    padding: 65px 18px 62px 298px;
+    margin-left: -280px;
+    flex-shrink: 0;
+    opacity: 0.7;
+  }
+}
+
+.advantages-svg {
+  @include media(to-desktop) {
+    display: none;
+  }
+
+  @include media(desktop) {
+    display: block;
+    border: 4px solid #009947;
+    box-shadow: 0 0 40px 0 rgba(17, 124, 59, 0.5);
+    background: rgba(0, 153, 71, 0.1);
+    border-radius: 16px;
+    padding: 4px;
+    width: 58px;
+    height: 58px;
+    margin-top: 59px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.7;
+  }
+}
+
+.advantages-bg {
+  @include media(to-desktop) {
+    display: none;
+  }
+
+  @include media(desktop) {
+    width: 266px;
+    height: 893px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+  }
+}

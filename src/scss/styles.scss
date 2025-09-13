@@ -1,0 +1,25 @@
+@use './common/global.scss';
+@use './header.scss';
+@use './hero.scss';
+@use './advantages.scss';
+@use './how-to-play.scss';
+@use './tips.scss';
+@use './reviews.scss';
+@use './faq.scss';
+@use './ready.scss';
+
+@use './footer.scss';
+@use './cookie-popup.scss';
+@use './pages.scss';
+
+:root {
+  font-family: 'Lato', sans-serif;
+  background-color: #0b3a21;
+  color: #fff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}

@@ -1,0 +1,127 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.pages-section {
+  h1 {
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 700;
+    line-height: 150%;
+    text-align: center;
+
+    @include media(to-desktop) {
+      font-size: 24px;
+      margin-bottom: 30px;
+    }
+
+    @include media(desktop) {
+      font-size: 40px;
+      padding-bottom: 48px;
+    }
+  }
+
+  h2 {
+    text-align: start;
+    font-weight: 700;
+    line-height: 150%;
+    margin-bottom: 16px;
+
+    @include media(to-desktop) {
+      font-size: 16px;
+      margin-top: 16px;
+    }
+
+    @include media(desktop) {
+      font-size: 24px;
+
+      margin-top: 24px;
+    }
+  }
+
+  .mb-16 {
+    @include media(to-desktop) {
+      margin-bottom: 16px;
+    }
+
+    @include media(desktop) {
+      margin-bottom: 24px;
+    }
+  }
+
+  pre,
+  a,
+  li,
+  p {
+    font-weight: 400;
+    line-height: 150%;
+
+    @include media(to-desktop) {
+      font-size: 16px;
+    }
+
+    @include media(desktop) {
+      font-size: 24px;
+    }
+  }
+
+  pre {
+    font-family: inherit;
+    white-space: pre-line;
+    margin: 0;
+  }
+
+  a {
+    display: inline;
+    word-wrap: break-word;
+  }
+
+  ul {
+    list-style-type: disc;
+    padding-left: 26px;
+  }
+
+  .underline {
+    text-decoration: underline;
+    text-decoration-skip-ink: none;
+  }
+
+  .bold {
+    font-weight: 700;
+  }
+}
+
+.pages-wrapper {
+  background: #062714;
+
+  @include media(to-desktop) {
+    padding-top: 82px;
+    padding-bottom: 35px;
+    border-left: 2px solid #79af92;
+    border-right: 2px solid #79af92;
+    border-top: 2px solid #79af92;
+    border-radius: 30px 30px 0 0;
+    padding-left: 17px;
+    padding-right: 18px;
+  }
+
+  @include media(desktop) {
+    border-left: 4px solid #79af92;
+    border-right: 4px solid #79af92;
+    border-top: 4px solid #79af92;
+    border-radius: 40px 40px 0 0;
+    padding-left: 30px;
+    padding-right: 36px;
+    margin-top: 72px;
+    padding-top: 80px;
+    padding-bottom: 53px;
+  }
+}
+
+.pages-container {
+  @include media(desktop) {
+    background-image: url('/img/bg/shine.png'),
+      url('/img/bg/shine-advantages.png');
+    background-repeat: no-repeat;
+    background-size: 266px 893px;
+    background-position: left 1802px, right 577px;
+  }
+}

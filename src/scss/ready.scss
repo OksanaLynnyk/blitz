@@ -1,0 +1,57 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.ready {
+  h2 {
+    margin-bottom: 16px;
+  }
+
+  @include media(to-desktop) {
+    .text {
+      text-align: center;
+    }
+  }
+
+  @include media(desktop) {
+    h2 {
+      text-align: start;
+    }
+  }
+}
+
+.ready-container {
+  @include media(desktop) {
+    background-image: url('/img/bg/shine.png');
+    background-size: 266px 893px;
+    background-repeat: no-repeat;
+    background-position: left top;
+  }
+}
+
+.ready-wrapper {
+  @include media(to-desktop) {
+    padding-bottom: 36px;
+  }
+
+  @include media(desktop) {
+    padding-top: 260px;
+    padding-bottom: 89px;
+    padding-left: 463px;
+    padding-right: 118px;
+    position: relative;
+  }
+}
+
+.ready-img {
+  @include media(to-desktop) {
+    display: none;
+  }
+
+  @include media(desktop) {
+    width: 351px;
+    height: 532px;
+    position: absolute;
+    top: 60px;
+    left: 0;
+  }
+}

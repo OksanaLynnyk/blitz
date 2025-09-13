@@ -1,0 +1,68 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.footer {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  background-color: #0b3a21;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-list {
+  display: flex;
+  align-items: center;
+
+  @include media(to-desktop) {
+    justify-content: center;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  @include media(desktop) {
+    gap: 19px;
+  }
+}
+
+.footer-text {
+  font-weight: 700;
+  line-height: 150%;
+  letter-spacing: 0.01em;
+  text-align: center;
+
+  @include media(to-desktop) {
+    font-size: 14px;
+  }
+
+  @include media(desktop) {
+    font-size: 20px;
+  }
+}
+
+.footer-link {
+  transition: color 300ms ease;
+  font-weight: 400;
+  line-height: 150%;
+  letter-spacing: 0.01em;
+  text-decoration: underline;
+  text-decoration-skip-ink: none;
+
+  @include media(to-desktop) {
+    font-size: 16px;
+  }
+
+  @include media(desktop) {
+    font-size: 20px;
+  }
+
+  &:hover,
+  &:focus {
+    color: #009947;
+  }
+}

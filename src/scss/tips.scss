@@ -1,0 +1,115 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.tips {
+  @include media(desktop) {
+    h2,
+    .text {
+      opacity: 0.7;
+    }
+  }
+
+  .text {
+    @include media(to-desktop) {
+      text-align: center;
+    }
+  }
+}
+
+.tips-container {
+  @include media(desktop) {
+    position: relative;
+  }
+}
+
+.tips-subtext {
+  text-align: center;
+  @include media(desktop) {
+    width: 483px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 37px;
+}
+
+.tips-item {
+  display: flex;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  @include media(desktop) {
+    gap: 24px;
+    align-items: center;
+    opacity: 0.7;
+  }
+}
+
+.tips-text {
+  font-weight: 700;
+  line-height: 150%;
+
+  @include media(to-desktop) {
+    text-align: center;
+    font-size: 18px;
+  }
+
+  @include media(desktop) {
+    font-size: 20px;
+    width: 192px;
+  }
+}
+
+.tips-svg {
+  width: 50px;
+  height: 50px;
+
+  @include media(to-desktop) {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  @include media(desktop) {
+    transform: rotate(-90deg);
+  }
+}
+
+.tips-text-wrapper {
+  background: #009947;
+  border-radius: 12px;
+  padding: 16px;
+
+  @include media(to-desktop) {
+    width: 312px;
+    height: 56px;
+  }
+
+  @include media(desktop) {
+    width: 295px;
+    height: 62px;
+  }
+}
+
+.tips-bg {
+  @include media(to-desktop) {
+    display: none;
+  }
+
+  @include media(desktop) {
+    width: 266px;
+    height: 893px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+}

@@ -1,0 +1,115 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.hero-section {
+  overflow: hidden;
+  position: relative;
+
+  .text {
+    position: relative;
+    z-index: 10;
+
+    @include media(to-desktop) {
+      text-align: center;
+    }
+  }
+
+  h1 {
+    position: relative;
+    z-index: 10;
+  }
+}
+
+.hero-wrapper {
+  @include media(to-desktop) {
+    border-top: 2px solid #79af92;
+    border-radius: 30px 30px 0 0;
+    padding-top: 207px;
+    padding-bottom: 62px;
+  }
+
+  @include media(desktop) {
+    padding-left: 71px;
+    padding-right: 505px;
+    padding-top: 186px;
+    padding-bottom: 426px;
+    position: relative;
+    border-top: 4px solid #79af92;
+    border-radius: 40px 40px 0 0;
+    margin-top: 72px;
+    opacity: 1;
+  }
+}
+
+.logo {
+  box-shadow: 0 0 40px 0 rgba(17, 124, 59, 0.5),
+    inset 0 0 2px 0 rgba(7, 45, 23, 0.5);
+
+  @include media(to-desktop) {
+    width: 73px;
+    height: 73px;
+    border-radius: 16px;
+    margin-bottom: 174px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @include media(desktop) {
+    position: absolute;
+    border-radius: 40px;
+    width: 130px;
+    height: 130px;
+    top: 420px;
+    left: 476px;
+  }
+}
+
+.google {
+  position: relative;
+  z-index: 10;
+  border-radius: 6px;
+  margin-top: 16px;
+  background-image: url('/img/hero/google.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-color: #fff;
+  transition: background-color 300ms ease;
+
+  @include media(to-desktop) {
+    width: 208px;
+    height: 54px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @include media(desktop) {
+    width: 270px;
+    height: 60px;
+  }
+
+  &:hover,
+  &:focus {
+    background-color: #009947;
+  }
+}
+
+.hero-bg {
+  position: absolute;
+
+  @include media(to-desktop) {
+    top: 49px;
+    width: 598px;
+    height: 389px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  @include media(desktop) {
+    width: 1331px;
+    height: 866px;
+    top: 72px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}

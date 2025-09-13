@@ -1,0 +1,83 @@
+@use './common/mixins' as *;
+@use './common/breakpoints' as bp;
+
+.how-to-play {
+  .text {
+    text-align: center;
+  }
+
+  @include media(desktop) {
+    h2 {
+      opacity: 0.7;
+    }
+  }
+}
+
+.how-to-play-list {
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include media(to-desktop) {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  @include media(desktop) {
+    gap: 56px;
+  }
+}
+
+.how-to-play-item {
+  @include media(to-desktop) {
+    border-radius: 24px;
+    padding: 16px 37px;
+    width: 284px;
+    height: 203px;
+    background: #009947;
+  }
+
+  @include media(desktop) {
+    padding: 16px 15px;
+    width: 241px;
+    height: 254px;
+    opacity: 0.7;
+
+    &:nth-of-type(2) {
+      background: #009947;
+      border-radius: 24px;
+    }
+  }
+}
+
+.how-to-play-count {
+  font-family: 'Ubuntu', sans-serif;
+  border-radius: 16px;
+  padding: 4px 17px;
+  width: 50px;
+  height: 50px;
+  background: #009947;
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 150%;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.how-to-play-name {
+  line-height: 150%;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: 700;
+
+  @include media(to-desktop) {
+    font-size: 18px;
+  }
+
+  @include media(desktop) {
+    font-size: 22px;
+  }
+}
